@@ -1,17 +1,24 @@
-<package format="2">
+<?xml version="1.0"?>
+<package format="3">
   <name>pva_tracker</name>
   <version>1.0.0</version>
-  <description>
-    <p>track pva given by path planner</p>
-    <p>This package </p>
-  </description>
-  <author>Clarence</author>
-  <maintainer email="947089399@qq.com" />
-  <license>BSD 3-Clause</license>
-  <buildtool_depend>catkin</buildtool_depend>
-  <depend>roscpp</depend>
-  <build_depend>rospy</build_depend>
-  <exec_depend>rospy</exec_depend>
+  <description>Track PVA commands from a path planner</description>
+
+  <maintainer email="947089399@qq.com">Clarence</maintainer>
+  <license>BSD-3-Clause</license>
+
+  <buildtool_depend>ament_cmake</buildtool_depend>
+
+  <depend>rclcpp</depend>
+  <depend>trajectory_msgs</depend>
+  <depend>geometry_msgs</depend>
+  <depend>mavros_msgs</depend>
+  <depend>nav_msgs</depend>
+
+  <build_depend>eigen3_cmake_module</build_depend>
+  <build_depend>eigen</build_depend>
+
   <export>
+    <build_type>ament_cmake</build_type>
   </export>
 </package>
